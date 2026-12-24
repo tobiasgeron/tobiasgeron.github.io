@@ -1,0 +1,57 @@
+.research-row {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: stretch;
+}
+
+.research-card {
+	background: #ffffff;
+	border-radius: 6px;
+	box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+	overflow: hidden;
+	display: flex;
+	flex-direction: column;
+	height: 100%;
+	transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.research-card:hover {
+	transform: translateY(-4px);
+	box-shadow: 0 6px 16px rgba(0, 0, 0, 0.14);
+}
+
+.research-card-img {
+	width: 100%;
+	height: 20em; /* adjust height as desired */
+	background-color: #000;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	overflow: hidden;
+}
+
+.research-card-img img {
+	width: 100%;
+	height: 100%;
+	object-fit: cover; /* can also do contain */
+	display: block;
+}
+
+.research-card-body {
+	padding: 1.25em;
+	text-align: left;
+	flex-grow: 1;
+}
+
+.research-card-body h3 {
+	margin: 0 0 0.5em 0;
+	font-size: 1.15em;
+	line-height: 1.3;
+}
+
+.research-card-body p {
+	margin: 0;
+	font-size: 0.9em;
+	line-height: 1.5;
+	color: #555;
+}
