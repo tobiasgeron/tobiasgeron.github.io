@@ -1,0 +1,129 @@
+<!DOCTYPE HTML>
+<!--
+	Miniport by HTML5 UP
+	html5up.net | @ajlkn
+	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+-->
+<html>
+	<head>
+        <!-- Google tag (gtag.js) -->
+        <script async src="https://www.googletagmanager.com/gtag/js?id=G-5JL4FNDWTZ"></script>
+        <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+
+        gtag('config', 'G-5JL4FNDWTZ');
+        </script>
+        
+
+		<title>Binary systems</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="stylesheet" href="assets/css/main.css" />
+
+
+        <!--For the equations-->
+        <!--<script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>-->
+        <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+
+
+	</head>
+	<body class="is-preload">
+
+		<!-- Nav -->
+			<nav id="nav">
+				<ul class="container" style="text-align:left;">
+                    <li><a href="index.html">Go back to main page</a></li>
+				</ul>
+			</nav>
+
+        <!-- Picture -->
+        <!--<article id="top" class="wrapper style4" style="background-image: url(images/ngc1300.jpg); background-repeat: no-repeat;
+        background-attachment: fixed;
+        background-position: center;
+        background-size: cover;
+        height: 960px;">
+        </article>-->
+
+        <!-- Picture -->
+        <!-- <article id="top" class="wrapper style4" style="background-image: url(images/ngc1300.jpg); 
+        background-position: center;
+        background-size: cover;
+        height: 960px;"> -->
+            
+
+        <!-- Research -->
+            <article id="research" class="wrapper style2">
+                <div class="container" style="text-align: justify;">
+                    <header style="text-align: center;">
+                        <h2>Binary systems in clusters</h2>
+                    </header>
+                    
+                    <div> <!-- General -->
+                        <p>
+                             As it turns out, Star Wars was right; <a href="https://www.youtube.com/watch?v=41ak2jr55fE">a binary sunset</a> is perhaps extremely common. It seems that most massive stars actually have a binary companion. Furthermore, binary systems are also crucial to multiple areas of astrophysics (e.g., see <a href="https://scixplorer.org/abs/2019arXiv190305094B/abstract">here</a>). For example, they are the precursors to Type Ia supernovae and gravitational wave sources. However, many methods to identify binary systems are not ideal. Traditional methods, such as radial velocity variability analysis and stellar photometric variability analysis, are biased towards binaries with short orbits and are observationally expensive.
+                        </p>
+                    </div>
+
+
+                    <div class="row" style = "align-items: center;"> <!-- FlexAE -->
+                        <div class="col-4 col-6-medium col-12-small">
+                            <p>
+                                Thus, in <a href="https://scixplorer.org/abs/2026arXiv260905616G/abstract">Géron et al. (2027)</a>, I developed a flexible autoencoder (AE) framework to identify binary systems. This framework, called flexAE, is able to deal with observational uncertainties, classifies targets directly in the latent space, and is able to use all the available data (i.e., all the photometric bands). The full model architecture is shown to the side. You can see the traditional autoencoder components: an encoder that takes input features \(x\) and transforms it into the latent space \(z\), which is then fed into a decoder that outputs the reconstructed features \(\hat{x}\). However, flexAE has a few more components: the observational uncertainties \(\sigma\) are also fed into the encoder, and it also outputs a scatter term \(\hat{s}\), which can be interpreted as the uncertainty on the reconstruction. Finally, there is also a dedicated classifier component that classifies directly on the latent space. You can find flexAE on GitHub <a href="https://github.com/tobiasgeron/flexAE">here</a>.
+                            </p>
+                        </div>
+
+                        <div class="col-8 col-7-large col-12-medium">
+                            <span class="image fit"><img src="images/flexAE_architecture.jpg" style = "border: 1px solid #555;" alt="" /><figcaption style = "font-size: 0.75em;letter-spacing: -0.020em; line-height: 1.25em">The architecture of flexAE, taken from Géron et al. (2027).</figcaption></span>
+                        </div>
+                    </div>
+
+
+                    
+
+
+                    <div class="row" style = "align-items: center;"> <!-- 2024ggi -->
+                        <div class="col-8 col-7-large col-12-medium">
+                            <p>
+                                In <a href="https://scixplorer.org/abs/2026arXiv260905616G/abstract">Géron et al. (2027)</a>, I used this framework to look for binary systems in <a href="https://en.wikipedia.org/wiki/47_Tucanae">47 Tucanae</a>, a nearby globular cluster. We first trained this model on simulated single stars and binary systems, before applying it to the cluster. We find a total 32 targets that are very likely binary systems, which corresponds to an observed binary fraction of 2.2%. We performed a preliminary completeness analysis, and suspect that the intrinsic binary fraction lies between 3.7 - 7.5%. This is in line with what was previously found for this cluster. 
+                            </p>
+                        </div>
+
+                        <div class="col-4 col-6-medium col-12-small">
+                            <span class="image fit"><img src="images/47Tuc.jpg" alt="" /><figcaption style = "font-size: 0.75em;letter-spacing: -0.020em; line-height: 1.25em">An image of 47 Tucanae, taken by ESO’s VISTA. Image credit: ESO/M.-R. Cioni/VISTA Magellanic Cloud survey.
+                            </figcaption></span>
+                        </div>
+                    </div>
+
+
+                    
+                    <div> <!-- Future work -->
+                        <p>
+                            The next step in this line of research is characterizing the binaries that we found, including measuring their mass ratios. There is also a lot of additional exciting work with flexAE going on, such as using it to identify the multiple stellar populations in 47 Tucanae, as well as applying it more broadly to many different clusters! 
+                        </p>
+                    </div>
+
+
+
+
+
+
+
+            </article>
+
+
+        
+
+
+		<!-- Scripts -->
+			<script src="assets/js/jquery.min.js"></script>
+			<script src="assets/js/jquery.scrolly.min.js"></script>
+			<script src="assets/js/browser.min.js"></script>
+			<script src="assets/js/breakpoints.min.js"></script>
+			<script src="assets/js/util.js"></script>
+			<script src="assets/js/main.js"></script>
+
+	</body>
+</html>

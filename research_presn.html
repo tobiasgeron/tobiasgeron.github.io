@@ -1,0 +1,119 @@
+<!DOCTYPE HTML>
+<!--
+	Miniport by HTML5 UP
+	html5up.net | @ajlkn
+	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+-->
+<html>
+	<head>
+        <!-- Google tag (gtag.js) -->
+        <script async src="https://www.googletagmanager.com/gtag/js?id=G-5JL4FNDWTZ"></script>
+        <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+
+        gtag('config', 'G-5JL4FNDWTZ');
+        </script>
+        
+
+		<title>Pre-SN variability</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="stylesheet" href="assets/css/main.css" />
+	</head>
+	<body class="is-preload">
+
+		<!-- Nav -->
+			<nav id="nav">
+				<ul class="container" style="text-align:left;">
+                    <li><a href="index.html">Go back to main page</a></li>
+				</ul>
+			</nav>
+
+        <!-- Picture -->
+        <!--<article id="top" class="wrapper style4" style="background-image: url(images/ngc1300.jpg); background-repeat: no-repeat;
+        background-attachment: fixed;
+        background-position: center;
+        background-size: cover;
+        height: 960px;">
+        </article>-->
+
+        <!-- Picture -->
+        <!-- <article id="top" class="wrapper style4" style="background-image: url(images/ngc1300.jpg); 
+        background-position: center;
+        background-size: cover;
+        height: 960px;"> -->
+            
+
+        <!-- Research -->
+            <article id="research" class="wrapper style2">
+                <div class="container" style="text-align: justify;">
+                    <header style="text-align: center;">
+                        <h2>Pre-SN variability</h2>
+                    </header>
+                    
+                    <div> <!-- General -->
+                        <p>
+                            I am also interested in various topics in time-domain astrophysics and am part of the Transient and Variable Star Science Collaboration of the <a href="https://rubinobservatory.org/">Vera Rubin Observatory</a>. I moved to Toronto as a Rubin Postdoctoral Fellow, and have spent the past few years writing software and preparing for Rubin's LSST. Rubin is expected to collect ~10 terabytes of data and generate an estimated ~10 million transient alerts <i>each night</i>, so being prepared for such a huge amount of data is important.
+                        </p>
+                    </div>
+
+
+                    <div> <!-- pre-SN variability -->
+                        <p>
+                            The progenitors of core-collapse supernovae (SNe) were historically thought to be relatively static in the final moments before explosion. However, recent observations challenge this view. We now know that around ~9% of core-collapse SN show signs of strong interaction with nearby dense circumstellar material (CSM). These are also called `SN Type IIn'. Interestingly, even many `normal' SNe observed within a few days of explosion also suggest the presence of a dense CSM. However, the origin and prevalence of this material remains unclear. One possible hypothesis is that this CSM is the result of eruptive outbursts (i.e. `mini explosions') shortly before the actual SN explosion. This so-called `pre-SN variability' has been observed in ~50% of SN Type IIn, but seems rare in other SN types. Detecting the presence (or absence) of this pre-SN variability is central to understanding the origin of this dense CSM and its formation mechanism. Furthermore, these late-stage eruptions also affect other aspects of stellar evolution, such as the internal structure of massive stars and the resultant compact objects, so correctly understanding these is vital.
+                        </p>
+                    </div>
+
+
+
+                    <div class="row" style = "align-items: center;"> <!-- 2024ggi -->
+                        <div class="col-8 col-7-large col-12-medium">
+                            <p>
+                                On 11 April 2024, a supernova called <a href="https://www.wis-tns.org/object/2024ggi">SN 2024ggi</a> was detected in a very nearby galaxy (D = 7.2 Mpc). It was classified as a SN Type II, and different groups have confirmed the presence of a dense CSM. This makes it an ideal target to look for pre-SN variability! I used a program called ATClean, developed by Rest et al. (2025), to analyse its pre-SN light curve and look for pre-SN variability. However, I did not find any significant signals, suggesting that the CSM around SN 2024ggi was deposited there by other methods. Together with more colleagues, we obtained radio data of this target as well, which allowed us to study the CSM density profile itself around SN 2024ggi. This revealed a two-component structure, which possibly needs two mechanisms to fully explain. For example, an extended atmosphere can explain the denser inner region quite nicely, while superwinds could be the cause behind the extended CSM region. If this is interesting to you, you can find many more details in <a href="https://scixplorer.org/abs/2026arXiv260931844G/abstract">Géron et al. (2027)</a>.
+                            </p>
+                        </div>
+
+                        <div class="col-4 col-6-medium col-12-small">
+                            <span class="image fit"><img src="images/2024ggi_lightcurve_locations.png" alt="" /><figcaption style = "font-size: 0.75em;letter-spacing: -0.020em; line-height: 1.25em">The location of SN 2024ggi. This is Figure 1 from <a href="https://scixplorer.org/abs/2026arXiv260931844G/abstract">Géron et al. (2027)</a>.
+                            </figcaption></span>
+                        </div>
+                    </div>
+
+
+
+
+
+                    <div> <!-- DETECT -->
+                        <p>
+                            In order to make the search for pre-SN variability as easy as possible with the upcoming Vera Rubin Observatory, I developed <i>Detection Efficiency and Threshold Estimation for Characterization of Transients</i>, or DETECT (yes, I am proud of the acronym). It is a Python package built to correctly characterize detection thresholds for any image taken by the Rubin Observatory. This is important as even state-of-the-art image subtraction pipelines struggle when the target is embedded in a nearby bright galaxies (and interesting pre-SN variability targets usually are). The DETECT pipeline works by performing a series of source injection, image subtraction, and forced photometry, as shown in the image below. The code is publicly available <a href="https://github.com/tobiasgeron/detect">here</a>. I used it on the first set of data from the Rubin Observatory, called Data Preview 1, in <a href='https://scixplorer.org/abs/2026AJ....172...45G/abstract'>Géron et al. (2026)</a>. We did not find any convincing evidence of pre-SN variability yet, but this exercise showed that the pipeline works. I am very excited to use it on upcoming data released from the Rubin Observatory!
+                        </p>
+
+                        <div class="col-4 col-6-medium col-12-small">
+                            <span class="image fit"><img src="images/detect_overview.png" style = "border: 1px solid #555;" alt="" /><figcaption style = "font-size: 0.75em;letter-spacing: -0.020em; line-height: 1.25em">Overview of the DETECT workflow applied on <a href="https://www.wis-tns.org/object/2025brs">SN 2025brs</a>, a Type Ia supernova. This figure is taken from Géron et al. (2026). The red cross denotes the reported location of SN 2025brs. DETECT performs a series of source injection, image subtraction and forced photometry to carefully calculate detection thresholds.
+                            </figcaption></span>
+                        </div>
+                    </div>
+                    
+
+
+
+
+
+            </article>
+
+
+        
+
+
+		<!-- Scripts -->
+			<script src="assets/js/jquery.min.js"></script>
+			<script src="assets/js/jquery.scrolly.min.js"></script>
+			<script src="assets/js/browser.min.js"></script>
+			<script src="assets/js/breakpoints.min.js"></script>
+			<script src="assets/js/util.js"></script>
+			<script src="assets/js/main.js"></script>
+
+	</body>
+</html>
